@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual Environment
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# FAISS Database
+vectorstore/
+
+# Vision Cache
+vision_cache/
+
+# Rendered Images
+temp/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
