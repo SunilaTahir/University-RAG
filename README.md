@@ -26,59 +26,8 @@ The system combines textual and visual knowledge to generate more accurate and c
 
 # 🏗 System Architecture
 
-```
-                University Lecture PDFs
-                         │
-                         ▼
-               PDF Processing (PyMuPDF)
-                ┌───────────────┐
-                │               │
-                ▼               ▼
-        Extract Text      Render Images
-                │               │
-                │               ▼
-                │       OpenCV Analysis
-                │               │
-                │      Diagram Filter
-                │               │
-                │        Diagram Slide?
-                │        /           \
-                │      No             Yes
-                │      │               │
-                │      │         OCR Check
-                │      │               │
-                │      │         Gemini Vision
-                │      │               │
-                │      │      Visual Description
-                │      │               │
-                └──────┴───────┬───────┘
-                               ▼
-                     Merge Text + Vision Docs
-                               │
-                               ▼
-                 Recursive Character Splitter
-                               │
-                               ▼
-                    BGE Small Embeddings
-                               │
-                               ▼
-                         FAISS Vector DB
-                               │
-                               ▼
-                         Streamlit Chatbot
-                               │
-                               ▼
-                        User Question
-                               │
-                               ▼
-                    Similarity Search
-                               │
-                               ▼
-                  Retrieved Text + Diagrams
-                               │
-                               ▼
-                       Gemini LLM Answer
-```
+<img width="694" height="768" alt="Gemini_Generated_Image_wli90owli90owli9" src="https://github.com/user-attachments/assets/c5a9ebfa-560c-45b4-aa46-ed6d4704db27" />
+
 
 ---
 
